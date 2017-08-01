@@ -15,7 +15,6 @@ void Main()
 //2番目に追加した要素を高速に削除する
 //デストラクタも呼んでくれる
  o.DeleteAt(1);
- o.New(25);
 
 //range based forで回す
  for(auto&& item : o)
