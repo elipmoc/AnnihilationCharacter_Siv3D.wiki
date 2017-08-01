@@ -7,7 +7,7 @@ void Main()
 {
 //プール作成（int型の変数を30個分用意）
  elipmocframework::ObjectPool<int> o(30);
-//newする（超高速＆＆コンストラクタも呼んでくれる）
+//placement newする（超高速＆＆コンストラクタも呼んでくれる）
  o.New(45);
  o.New(25);
  o.New(15);
